@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="game-shell" aria-label="Snake game">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Static browser game</p>
+            <h1>Snake</h1>
+          </div>
+          <div class="scoreboard" aria-live="polite">
+            <div class="score-card">
+              <span class="label">Score</span>
+              <strong id="score">0</strong>
+            </div>
+            <div class="score-card">
+              <span class="label">Best</span>
+              <strong id="best-score">0</strong>
+            </div>
+          </div>
+        </header>
+
+        <div class="board-wrap">
+          <canvas
+            id="game"
+            width="480"
+            height="480"
+            aria-label="Snake game board"
+            role="img"
+          ></canvas>
+
+          <div class="overlay" id="overlay">
+            <div class="overlay-card">
+              <p class="overlay-kicker" id="overlay-kicker">Ready?</p>
+              <h2 id="overlay-title">Press Start</h2>
+              <p id="overlay-text">
+                Use Arrow keys or W, A, S, D to steer. Eat food, grow longer,
+                and avoid walls and yourself.
+              </p>
+              <div class="overlay-actions">
+                <button id="start-button" class="primary-button" type="button">
+                  Start game
+                </button>
+                <p class="hint">Press Enter or Space to start/restart</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="info-panel">
+          <div>
+            <h2>Controls</h2>
+            <p>Move with <strong>Arrow keys</strong> or <strong>W A S D</strong>.</p>
+            <p>Press <strong>P</strong> to pause or resume.</p>
+          </div>
+          <div>
+            <h2>Goal</h2>
+            <p>Eat the food, grow your snake, and survive as long as you can.</p>
+          </div>
+        </section>
+
+        <section class="mobile-controls" aria-label="On-screen controls">
+          <button data-direction="up" type="button">▲</button>
+          <div class="mobile-row">
+            <button data-direction="left" type="button">◀</button>
+            <button data-direction="down" type="button">▼</button>
+            <button data-direction="right" type="button">▶</button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
